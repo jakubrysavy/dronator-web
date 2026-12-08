@@ -371,9 +371,9 @@ window.DRONATOR_SHORTS = [
       "ru": "Неприятная авария дрона: сколько будет стоить ремонт?"
     },
     "descriptions": {
-      "en": "Naboural jsem s dronem, počkej si na pád. Stojí to za to!",
+      "en": "I crashed my drone. Wait for the fall, it's worth it!",
       "cs": "Naboural jsem s dronem, počkej si na pád. Stojí to za to!",
-      "pl": "Naboural jsem s dronem, počkej si na pád. Stojí to za to!",
+      "pl": "Rozbiłem drona. Poczekaj na upadek, warto!",
       "de": "Ich habe meine Drohne gecrasht. Warte auf den Absturz, es lohnt sich!",
       "es": "He estrellado mi dron. Espera a la caída, ¡merece la pena!",
       "ru": "Я разбил дрон. Дождись падения, оно того стоит!"
